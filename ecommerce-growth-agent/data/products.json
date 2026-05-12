@@ -1,0 +1,7 @@
+[
+    {"id": 1, "name": "无线耳机", "price": 199, "sales": 1200},
+    {"id": 2, "name": "智能手环", "price": 99, "sales": 2300},
+    {"id": 3, "name": "便携榨汁机", "price": 149, "sales": 800},
+    {"id": 4, "name": "家用投影仪", "price": 799, "sales": 450},
+    {"id": 5, "name": "游戏键盘", "price": 299, "sales": 1600}
+]
